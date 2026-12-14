@@ -1,0 +1,1179 @@
+{
+  "mode": "vector",
+  "variant": "contextual",
+  "n": 57,
+  "summary": {
+    "hit@1": 0.4737,
+    "hit@3": 0.6842,
+    "hit@5": 0.8246,
+    "hit@8": 0.8246,
+    "recall@5": 0.8246,
+    "recall@8": 0.8246,
+    "mrr": 0.6081,
+    "by_category": {
+      "citation": {
+        "hit@5": 0.0,
+        "mrr": 0.0,
+        "n": 6
+      },
+      "commentary": {
+        "hit@5": 1.0,
+        "mrr": 0.792,
+        "n": 6
+      },
+      "plain": {
+        "hit@5": 0.895,
+        "mrr": 0.636,
+        "n": 38
+      },
+      "time": {
+        "hit@5": 1.0,
+        "mrr": 0.821,
+        "n": 7
+      }
+    },
+    "seconds": 0.012
+  },
+  "rows": [
+    {
+      "id": "z01",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.25,
+      "top": [
+        "1026.4(b)(1)",
+        "1026.4(b)",
+        "1026.4(b)(6)",
+        "1026.4(a)",
+        "1026.SuppI.4(a)(1)"
+      ]
+    },
+    {
+      "id": "z02",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.2,
+      "top": [
+        "1026.SuppI.18(e)",
+        "1026.SuppI.26(b)",
+        "1026.32(c)(2)",
+        "1026.SuppI.26(a)",
+        "1026.18(e)"
+      ]
+    },
+    {
+      "id": "z03",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.18(b)",
+        "1026.SuppI.38(o)(3)",
+        "1026.SuppI.32(b)(4)(i)",
+        "1026.32(b)(4)",
+        "1026.SuppI.37(h)(1)(ii)"
+      ]
+    },
+    {
+      "id": "z04",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.18(h)",
+        "1026.SuppI.18(h)",
+        "1026.18(g)",
+        "1026.SuppI.18(g)-1",
+        "1026.SuppI.18(s)(3)(i)(D)"
+      ]
+    },
+    {
+      "id": "z05",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.1,
+      "top": [
+        "1026.60(b)(9)",
+        "1026.SuppI.18(l)",
+        "1026.38(l)(3)",
+        "1026.SuppI.38(l)(3)",
+        "1026.6(b)(3)#2"
+      ]
+    },
+    {
+      "id": "z06",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.18(k)",
+        "1026.37(b)(7)",
+        "1026.SuppI.18(k)",
+        "1026.SuppI.37(b)(4)-1",
+        "1026.SuppI.18(k)(1)"
+      ]
+    },
+    {
+      "id": "z07",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1026.SuppI.18(j)",
+        "1026.18(m)",
+        "1026.SuppI.2(a)(18)",
+        "1026.SuppI.2(a)(25)-6",
+        "1026.18(o)"
+      ]
+    },
+    {
+      "id": "z08",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.05263157894736842,
+      "top": [
+        "1026.SuppI.17(b)",
+        "1026.SuppI.34(a)(5)(ii)",
+        "1026.SuppI.31(c)(1)",
+        "1026.19(f)(1)",
+        "1026.SuppI.19(f)(1)(i)-1"
+      ]
+    },
+    {
+      "id": "z09",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.25,
+      "top": [
+        "1026.5(a)(1)",
+        "1026.38(t)(3)",
+        "1026.41(c)",
+        "1026.17(a)",
+        "1026.31(b)"
+      ]
+    },
+    {
+      "id": "z10",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.3333333333333333,
+      "top": [
+        "1026.SuppI.22(a)(2)",
+        "1026.SuppI.22(a)(5)",
+        "1026.22(a)",
+        "1026.14(a)",
+        "1026.SuppI.22(a)(4)"
+      ]
+    },
+    {
+      "id": "z11",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.3333333333333333,
+      "top": [
+        "1026.SuppI.22(a)(3)",
+        "1026.22(b)",
+        "1026.22(a)",
+        "1026.SuppI.22(a)(5)",
+        "1026.SuppI.22(b)(1)"
+      ]
+    },
+    {
+      "id": "z12",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1026.SuppI.22(a)(4)",
+        "1026.18(d)",
+        "1026.SuppI.17(c)(2)(ii)",
+        "1026.SuppI.22(a)(5)",
+        "1026.SuppI.18(d)(2)"
+      ]
+    },
+    {
+      "id": "z13",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.2(a)(13)",
+        "1026.SuppI.2(a)(13)",
+        "1002.SuppI.14(b)(1)",
+        "1026.SuppI.17(b)",
+        "1002.14(b)"
+      ]
+    },
+    {
+      "id": "z14",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.2(a)(17)",
+        "1026.SuppI.2(a)(17)(i)-1",
+        "1026.SuppI.2(a)(17)",
+        "1026.SuppI.2(a)(17)(i)-5",
+        "1026.1(c)"
+      ]
+    },
+    {
+      "id": "z15",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.3(a)",
+        "1026.SuppI.3(a)-1",
+        "1026.SuppI.3(a)-9",
+        "1026.SuppI.Section 1026.23—Right of Rescission",
+        "1026.SuppI.2(a)(12)"
+      ]
+    },
+    {
+      "id": "z16",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1026.16(b)",
+        "1026.24(d)",
+        "1026.SuppI.24(d)(1)",
+        "1026.SuppI.24(d)(2)-1",
+        "1026.SuppI.24(d)"
+      ]
+    },
+    {
+      "id": "z17",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.24(c)",
+        "1026.SuppI.24(c)-1",
+        "1026.16(f)",
+        "1026.SuppI.24(a)",
+        "1026.SuppI.16(g)-5"
+      ]
+    },
+    {
+      "id": "z18",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.25(a)",
+        "1026.25(b)",
+        "1026.25(c)",
+        "1026.SuppI.25(c)(3)",
+        "1002.SuppI.111(a)"
+      ]
+    },
+    {
+      "id": "z19",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.3333333333333333,
+      "top": [
+        "1026.4(b)",
+        "1026.SuppI.4(b)",
+        "1026.4(c)",
+        "1026.4(b)(1)",
+        "1026.4(b)(3)"
+      ]
+    },
+    {
+      "id": "z20",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.25,
+      "top": [
+        "1026.4(b)(7)",
+        "1026.SuppI.4(b)",
+        "1026.SuppI.4(b)(7)",
+        "1026.4(d)(1)",
+        "1026.4(b)(8)"
+      ]
+    },
+    {
+      "id": "z21",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1026.SuppI.17(f)-1",
+        "1026.18(f)",
+        "1026.SuppI.19(b)(2)(i)",
+        "1026.SuppI.6(a)(1)(ii)-8",
+        "1026.SuppI.19(b)(2)(vii)-3"
+      ]
+    },
+    {
+      "id": "z22",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.20(a)",
+        "1026.SuppI.20(a)(5)",
+        "1026.SuppI.20(a)-1",
+        "1026.SuppI.17(f)-3",
+        "1026.SuppI.20(a)-4"
+      ]
+    },
+    {
+      "id": "z23",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1026.SuppI.51(a)(1)(i)-1",
+        "1026.51(a)",
+        "1026.SuppI.51(a)(1)(i)-4",
+        "1026.SuppI.51(a)(1)(i)-6",
+        "1026.SuppI.51(b)(1)-2"
+      ]
+    },
+    {
+      "id": "z24",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.08333333333333333,
+      "top": [
+        "1026.AppendixH.I WISH TO CANCEL",
+        "1026.AppendixH.How To Cancel",
+        "1026.48(d)",
+        "1026.SuppI.48(d)",
+        "1026.47(c)"
+      ]
+    },
+    {
+      "id": "z25",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.18(r)",
+        "1026.SuppI.18(r)",
+        "1026.SuppI.37(h)(1)(iv)",
+        "1026.38(h)(5)",
+        "1026.SuppI.38(i)(5)"
+      ]
+    },
+    {
+      "id": "z26",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1026.SuppI.18(g)-1",
+        "1026.18(g)",
+        "1026.SuppI.18(g)(1)",
+        "1026.SuppI.18(g)(2)",
+        "1026.SuppI.37(b)(3)"
+      ]
+    },
+    {
+      "id": "c01",
+      "category": "citation",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.0,
+      "top": [
+        "1026.19(d)",
+        "1026.SuppI.Section 1026.18—Content of Disclosures",
+        "1026.SuppI.18(s)",
+        "1026.SuppI.40(d)",
+        "1026.SuppI.18(d)"
+      ]
+    },
+    {
+      "id": "c02",
+      "category": "citation",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.0,
+      "top": [
+        "1026.39(a)",
+        "1002.SuppI.14(a)",
+        "1026.SuppI.40(d)(9)",
+        "1026.40(d)(9)",
+        "1026.2(a)"
+      ]
+    },
+    {
+      "id": "c03",
+      "category": "citation",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.0,
+      "top": [
+        "1026.SuppI.13(a)(3)",
+        "1026.SuppI.43(c)(3)-3",
+        "1026.SuppI.20(a)(3)",
+        "1026.7(a)(3)",
+        "1026.SuppI.34(a)(3)"
+      ]
+    },
+    {
+      "id": "c04",
+      "category": "citation",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.0,
+      "top": [
+        "1002.107(a)(11)",
+        "1002.SuppI.intro",
+        "1002.113",
+        "1002.SuppI.104(b)(1)",
+        "1002.6(b)(1)"
+      ]
+    },
+    {
+      "id": "c05",
+      "category": "citation",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.0,
+      "top": [
+        "1026.SuppI.13(a)(1)",
+        "1026.SuppI.60(b)(13)",
+        "1026.13(i)",
+        "1002.SuppI.13(d)",
+        "1026.SuppI.13(d)"
+      ]
+    },
+    {
+      "id": "c06",
+      "category": "citation",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.0,
+      "top": [
+        "1026.2(a)",
+        "1026.2(a)(1)",
+        "1026.32(b)",
+        "1026.7(b)(2)",
+        "1026.2(a)(2)"
+      ]
+    },
+    {
+      "id": "k01",
+      "category": "commentary",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1026.SuppI.4(a)-4#2",
+        "1026.SuppI.4(a)-1",
+        "1026.2(a)(9)",
+        "1026.SuppI.18(b)(2)",
+        "1026.4(b)(9)"
+      ]
+    },
+    {
+      "id": "k02",
+      "category": "commentary",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.SuppI.4(a)-1",
+        "1026.SuppI.2(a)(9)",
+        "1026.4(b)(1)",
+        "1026.2(a)(9)",
+        "1026.4(a)"
+      ]
+    },
+    {
+      "id": "k03",
+      "category": "commentary",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.25,
+      "top": [
+        "1026.4(b)(6)",
+        "1026.SuppI.2(a)(23)",
+        "1026.4(b)(9)",
+        "1026.SuppI.4(a)-1",
+        "1026.SuppI.18(b)(3)-2"
+      ]
+    },
+    {
+      "id": "k04",
+      "category": "commentary",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.SuppI.4(a)-4",
+        "1026.SuppI.4(a)-4#2",
+        "1026.SuppI.60(b)(4)-1",
+        "1026.SuppI.4(b)(11)(i)",
+        "1026.60(b)(4)"
+      ]
+    },
+    {
+      "id": "k05",
+      "category": "commentary",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.SuppI.4(a)-4#2",
+        "1026.SuppI.4(a)-1",
+        "1026.4(a)",
+        "1026.4(b)(6)",
+        "1026.9(d)"
+      ]
+    },
+    {
+      "id": "k06",
+      "category": "commentary",
+      "hit@1": 1.0,
+      "recall@1": 0.5,
+      "hit@3": 1.0,
+      "recall@3": 0.5,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.SuppI.3(b)-1",
+        "1026.SuppI.35(c)(2)(ii)-1",
+        "1026.SuppI.35(b)(2)(vi)(A)-1",
+        "1026.3(b)",
+        "1026.SuppI.32(a)-1"
+      ]
+    },
+    {
+      "id": "b01",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.2,
+      "top": [
+        "1002.SuppI.9(a)-0",
+        "1002.AppendixC.Form C-8—Sample Disclosure of Right To Request Specific Reas",
+        "1002.AppendixC.Form C-5—Sample Disclosure of Right To Request Specific Reas",
+        "1002.AppendixC.Form C-2—Sample Notice of Action Taken and Statement of Reas",
+        "1002.9(a)"
+      ]
+    },
+    {
+      "id": "b02",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 0.0,
+      "recall@5": 0.0,
+      "hit@8": 0.0,
+      "recall@8": 0.0,
+      "mrr": 0.07692307692307693,
+      "top": [
+        "1002.SuppI.9(b)-7",
+        "1002.SuppI.9(b)-0",
+        "1002.AppendixC.Form C-5—Sample Disclosure of Right To Request Specific Reas",
+        "1002.AppendixC.Form C-3—Sample Notice of Action Taken and Statement of Reas",
+        "1002.AppendixC.Form C-2—Sample Notice of Action Taken and Statement of Reas"
+      ]
+    },
+    {
+      "id": "b03",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.2(z)",
+        "1002.4(a)",
+        "1002.6(b)(1)",
+        "1002.4(b)",
+        "1002.SuppI.2(z)"
+      ]
+    },
+    {
+      "id": "b04",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.5(d)",
+        "1002.SuppI.5(d)",
+        "1002.2(u)",
+        "1002.SuppI.6(b)-1",
+        "1002.5(c)"
+      ]
+    },
+    {
+      "id": "b05",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1002.SuppI.7(d)-1",
+        "1002.7(d)",
+        "1002.SuppI.7(d)-1#2",
+        "1002.SuppI.7(d)-2",
+        "1002.SuppI.7(d)-2#2"
+      ]
+    },
+    {
+      "id": "b06",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.12(b)(3)",
+        "1002.12(b)(1)",
+        "1002.111(a)",
+        "1002.SuppI.111(a)",
+        "1002.SuppI.12(b)"
+      ]
+    },
+    {
+      "id": "b07",
+      "category": "plain",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.2,
+      "top": [
+        "1002.AppendixC.Form C-9—Sample Disclosure of Right To Receive a Copy of App",
+        "1026.SuppI.35(c)(5)(i)",
+        "1002.SuppI.14(a)(2)",
+        "1026.SuppI.35(c)(6)(i)",
+        "1002.14(a)"
+      ]
+    },
+    {
+      "id": "b08",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.5(b)",
+        "1002.6(b)(9)",
+        "1002.5(a)(1)",
+        "1002.13(b)",
+        "1002.13(c)"
+      ]
+    },
+    {
+      "id": "b09",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.2(c)",
+        "1002.SuppI.2(c)",
+        "1002.2",
+        "1002.2(b)",
+        "1002.SuppI.Section 1002.9—Notifications"
+      ]
+    },
+    {
+      "id": "b10",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.9(c)",
+        "1002.SuppI.9(c)",
+        "1002.AppendixC.Form C-6—Sample Notice of Incomplete Application and Request",
+        "1002.SuppI.107(c)(2)-2",
+        "1002.SuppI.107(c)(1)"
+      ]
+    },
+    {
+      "id": "b11",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.8(a)",
+        "1002.8(b)",
+        "1002.SuppI.8(a)",
+        "1002.SuppI.8(b)",
+        "1002.8(c)"
+      ]
+    },
+    {
+      "id": "b12",
+      "category": "plain",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.4(b)",
+        "1002.SuppI.4(b)-1",
+        "1026.24(h)(2)",
+        "1026.24(h)(4)",
+        "1026.24(h)(6)"
+      ]
+    },
+    {
+      "id": "t01",
+      "category": "time",
+      "hit@1": 1.0,
+      "recall@1": 0.5,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.3(b)",
+        "1026.SuppI.3(b)-4",
+        "1026.SuppI.3(b)-2#3",
+        "1026.3",
+        "1026.SuppI.3(b)-1"
+      ]
+    },
+    {
+      "id": "t02",
+      "category": "time",
+      "hit@1": 1.0,
+      "recall@1": 0.5,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.3(b)",
+        "1026.SuppI.3(b)-1",
+        "1026.3",
+        "1026.SuppI.3(b)-2#3",
+        "1026.SuppI.3(b)-4"
+      ]
+    },
+    {
+      "id": "t04",
+      "category": "time",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1026.62(a)",
+        "1026.62(b)",
+        "1026.SuppI.2(a)(14)-3",
+        "1026.62(c)",
+        "1026.SuppI.8(b)"
+      ]
+    },
+    {
+      "id": "t05",
+      "category": "time",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.4(b)",
+        "1002.107(c)",
+        "1002.SuppI.Section 1002.4—General Rules-1",
+        "1002.4(a)",
+        "1002.SuppI.107(c)(3)"
+      ]
+    },
+    {
+      "id": "t06",
+      "category": "time",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.5,
+      "top": [
+        "1002.SuppI.4(b)-1",
+        "1002.4(b)",
+        "1002.SuppI.2(l)",
+        "1002.1(b)",
+        "1002.4(c)"
+      ]
+    },
+    {
+      "id": "t07",
+      "category": "time",
+      "hit@1": 0.0,
+      "recall@1": 0.0,
+      "hit@3": 0.0,
+      "recall@3": 0.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 0.25,
+      "top": [
+        "1002.SuppI.114(b)-1",
+        "1002.SuppI.114(b)-4#2",
+        "1002.SuppI.114(c)-1",
+        "1002.114(b)",
+        "1002.114(a)"
+      ]
+    },
+    {
+      "id": "t08",
+      "category": "time",
+      "hit@1": 1.0,
+      "recall@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "hit@5": 1.0,
+      "recall@5": 1.0,
+      "hit@8": 1.0,
+      "recall@8": 1.0,
+      "mrr": 1.0,
+      "top": [
+        "1002.114(b)",
+        "1002.SuppI.114(b)",
+        "1002.SuppI.114(c)-1",
+        "1002.114(a)",
+        "1002.SuppI.114(c)-6"
+      ]
+    }
+  ]
+}
