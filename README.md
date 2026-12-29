@@ -2,6 +2,13 @@
 
 **Cited answers on US lending rules, as they stood on any date since 2017.**
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://reg-lens.streamlit.app)
+[![tests](https://github.com/shobhitacharyagithub/reg-lens/actions/workflows/tests.yml/badge.svg)](https://github.com/shobhitacharyagithub/reg-lens/actions/workflows/tests.yml)
+
+**Live demo: [reg-lens.streamlit.app](https://reg-lens.streamlit.app).** Free to try, within a $0.25 daily
+budget and 3 answers per visitor per day ("Show passages only" never calls Claude). The same page is
+also embedded as a tab in a Salesforce lending app, through an iframe.
+
 reg-lens is a retrieval-augmented generation (RAG) system over two consumer-lending regulations:
 **Regulation Z** (Truth in Lending, 12 CFR 1026) and **Regulation B** (Equal Credit Opportunity,
 12 CFR 1002), including their official interpretations. Ask a question in plain English or by
@@ -232,7 +239,7 @@ reglens eval answers --modes bm25 --yes         # baseline for comparison
 
 The app needs only the "path" search variant, so `python scripts/build_lite_db.py` builds a 38 MB copy of the database (`build/reglens-lite.db.gz`). It is attached to the GitHub release `data-v1`, and the app downloads and checks it on first start.
 
-To deploy: sign in at share.streamlit.io with GitHub, choose **Create app**, pick this repository, branch `main` and main file `streamlit_app.py`, set Python 3.12 under **Advanced settings**, and paste your keys into **Secrets** in the form shown in `.streamlit/secrets.toml.example`. To embed the page in an iframe (for example in Salesforce), add `?embed=true` to the app's address.
+It runs at https://reg-lens.streamlit.app. To deploy your own copy: sign in at share.streamlit.io with GitHub, choose **Create app**, pick this repository, branch `main` and main file `streamlit_app.py`, set Python 3.12 under **Advanced settings**, and paste your keys into **Secrets** in the form shown in `.streamlit/secrets.toml.example`. To embed the page in an iframe (for example in Salesforce), add `?embed=true` to the app's address.
 
 ## Cost
 
