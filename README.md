@@ -221,6 +221,19 @@ reglens eval answers --yes                      # full pipeline
 reglens eval answers --modes bm25 --yes         # baseline for comparison
 ```
 
+## Public demo on Streamlit Community Cloud
+
+`streamlit_app.py` runs the same engine as a public web page, protected against runaway spending:
+
+- **Daily budget:** a hard cap on Claude + Voyage spend per day (default $0.25). Before each answer the app holds back $0.06 and then records the real cost, which it shows under every answer (about 2–3 cents).
+- **Per-visitor limits:** 3 answers per visitor per day and 3 per visit. "Show passages only" never calls Claude and stays free.
+- **Repeat questions are free:** an answer already given (same question and dates) is shown again without a new Claude call.
+- The counters reset when the app restarts, so also set a monthly **spend limit in the Claude Console**; that limit holds no matter what.
+
+The app needs only the "path" search variant, so `python scripts/build_lite_db.py` builds a 38 MB copy of the database (`build/reglens-lite.db.gz`). It is attached to the GitHub release `data-v1`, and the app downloads and checks it on first start.
+
+To deploy: sign in at share.streamlit.io with GitHub, choose **Create app**, pick this repository, branch `main` and main file `streamlit_app.py`, set Python 3.12 under **Advanced settings**, and paste your keys into **Secrets** in the form shown in `.streamlit/secrets.toml.example`. To embed the page in an iframe (for example in Salesforce), add `?embed=true` to the app's address.
+
 ## Cost
 
 | Step | Model | Rough cost |

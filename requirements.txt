@@ -1,0 +1,7 @@
+# For Streamlit Community Cloud (streamlit_app.py). Local development uses pyproject.toml.
+streamlit==1.69.0
+anthropic>=2.20
+voyageai>=0.6
+numpy>=1.26
+httpx>=0.27
+pydantic>=2.6
